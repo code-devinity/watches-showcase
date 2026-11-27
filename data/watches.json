@@ -4390,7 +4390,27 @@
       "upcoming": false,
       "limited": false,
       "addedAt": "2026-11-22"
+    },
+    {
+      "id": "avi8-hawker-harrier-hud-gradient-orange-av4117-03",
+      "name": "AVI-8 HAWKER HARRIER HUD AUTOMATIC GRADIENT ORANGE",
+      "brand": "AVI-8",
+      "price": 22112,
+      "image": "https://avi-8.com/cdn/shop/files/AV-4117-03-Q_1800x1800.png?v=1723435365",
+      "link": "https://avi-8.com/collections/hud-automatic/products/hawker-harrier-hud-automatic-gradient-orange-av-4117-03",
+      "description": "Hawker Harrier HUD Automatic - Gradient Orange (AV-4117-03). Multi-layered degrade dial inspired by cutting-edge aviation head-up displays, mimicking aircraft instrumentation. Japanese NH35 automatic with 3 hands and date, 44.0mm stainless steel case, 15.0mm thick, 52.0mm lug-to-lug, orange applied baton index dial with Swiss Super-LumiNova, mineral lens, pull-out crown, 22mm orange rubber/leather strap, 5 ATM, 180g, 2 year international warranty. Price USD $239 sale (was $350), converted at 1 USD = Rs 92.52 (27 Nov 2026).",
+      "series": "HAWKER HARRIER",
+      "movement": "Automatic",
+      "dialSize": 44,
+      "watchType": [
+        "Casual",
+        "Field"
+      ],
+      "microbrand": false,
+      "upcoming": false,
+      "limited": false,
+      "addedAt": "2026-11-27"
     }
   ],
-  "lastUpdated": "2026-11-22T12:00:00.000Z"
+  "lastUpdated": "2026-11-27T12:00:00.000Z"
 }
