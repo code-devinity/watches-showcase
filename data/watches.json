@@ -4370,7 +4370,27 @@
       "upcoming": true,
       "limited": true,
       "addedAt": "2026-11-05"
+    },
+    {
+      "id": "tiquetoque-discman-zero",
+      "name": "TIQUE TOQUE DISCMAN ZERO",
+      "brand": "TIQUE TOQUE",
+      "price": 4990,
+      "image": "https://tiquetoque.com/cdn/shop/files/DSC00665.jpg?v=1770713256&width=1946",
+      "link": "https://tiquetoque.com/products/discman",
+      "description": "Discman Zero - Everyday Quartz Magic. A nostalgia-fuelled rebellion against the streaming era: brushed silver dial capturing the reflective shimmer of a compact disc with iconic concentric grooves, a bold central cutout nodding to the spindle hole, and a standout red marker at track 3. 39mm round high-grade alloy case, silver colour, stainless steel caseback and 21mm stainless steel bracelet, brushed metal dial, rotating disc hands. Japanese Miyota quartz movement, mineral glass, 3 ATM. Bestseller with 13 reviews.",
+      "series": "DISCMAN",
+      "movement": "Quartz",
+      "dialSize": 39,
+      "watchType": [
+        "Casual",
+        "Dress"
+      ],
+      "microbrand": true,
+      "upcoming": false,
+      "limited": false,
+      "addedAt": "2026-11-22"
     }
   ],
-  "lastUpdated": "2026-11-05T07:00:00.000Z"
+  "lastUpdated": "2026-11-22T12:00:00.000Z"
 }
