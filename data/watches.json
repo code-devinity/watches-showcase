@@ -4410,7 +4410,67 @@
       "upcoming": false,
       "limited": false,
       "addedAt": "2026-11-27"
+    },
+    {
+      "id": "hmt-tareeq-automatic-turquoise-blue",
+      "name": "HMT TAREEQ AUTOMATIC SS TURQUOISE BLUE",
+      "brand": "HMT",
+      "price": 11599,
+      "image": "https://www.hmtwatches.in/storage/app/public/image/all_images/1211261751752208.jpg",
+      "link": "https://www.hmtwatches.in/product-1224-hmt-mens-tareeq-automatic-ss-turquoise-blue",
+      "description": "HMT Men's Tareeq Automatic SS Turquoise Blue. Model No. Tareeq ADD, from the HMT Tareeq ADD collection. Analog with date, automatic movement, round steel case, 11.7mm thick, 40mm case width (3H-9H) and 48.5mm case length (6H-12H). Blue dial on a 20mm IPS metal strap with buckle clasp. 3 ATM water resistance, 12 month warranty. Manufactured and packed by HMT Limited, Bengaluru.",
+      "series": "TAREEQ",
+      "movement": "Automatic",
+      "dialSize": 40,
+      "watchType": [
+        "Dress",
+        "Casual"
+      ],
+      "microbrand": false,
+      "upcoming": false,
+      "limited": false,
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "hmt-kohinoor-quartz-b1-pink-sunray",
+      "name": "HMT KOHINOOR QUARTZ B1 PINK SUNRAY",
+      "brand": "HMT",
+      "price": 2899,
+      "image": "https://www.hmtwatches.in/storage/app/public/image/all_images/2901261624262652.jpg",
+      "link": "https://www.hmtwatches.in/product-1112-hmt-kohinoor-quartz-b1-pink-sunray",
+      "description": "HMT Kohinoor Quartz B1 Pink Sunray. Model No. Kohinoor Quartz, from the Kohinoor collection. Analog with day and date, quartz movement, round stainless steel case, 10.53mm thick, 35.6mm case width (3H-9H) and 41.1mm case length (6H-12H). Pink sunray dial on an 18mm IPS metal strap with clasp. 3 ATM water resistance, 12 month warranty. Manufactured and packed by HMT Limited, Bengaluru.",
+      "series": "KOHINOOR",
+      "movement": "Quartz",
+      "dialSize": 35.6,
+      "watchType": [
+        "Dress",
+        "Casual"
+      ],
+      "microbrand": false,
+      "upcoming": false,
+      "limited": false,
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "hmt-kohinoor-quartz-b1-dark-blue-sunray",
+      "name": "HMT KOHINOOR QUARTZ B1 DARK BLUE SUNRAY",
+      "brand": "HMT",
+      "price": 2899,
+      "image": "https://www.hmtwatches.in/storage/app/public/image/all_images/0403261859587556.jpg",
+      "link": "https://www.hmtwatches.in/product-1171-hmt-kohinoor-quartz-b1-dark-blue-sunray",
+      "description": "HMT Kohinoor Quartz B1 Dark Blue Sunray. Model No. Kohinoor Quartz, from the Kohinoor collection. Analog with day and date, quartz movement, round stainless steel case, 10.53mm thick, 35.6mm case width (3H-9H) and 41.1mm case length (6H-12H). Dark blue sunray dial on an 18mm IPS metal strap with clasp. 2 ATM water resistance, 12 month warranty. Manufactured and packed by HMT Limited, Bengaluru.",
+      "series": "KOHINOOR",
+      "movement": "Quartz",
+      "dialSize": 35.6,
+      "watchType": [
+        "Dress",
+        "Casual"
+      ],
+      "microbrand": false,
+      "upcoming": false,
+      "limited": false,
+      "addedAt": "2026-11-27"
     }
   ],
-  "lastUpdated": "2026-11-27T12:00:00.000Z"
+  "lastUpdated": "2026-11-27T13:00:00.000Z"
 }
