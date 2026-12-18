@@ -1032,32 +1032,38 @@
       "price": 60000,
       "image": "https://jaipur.watch/cdn/shop/products/CoinReedited-goldentigerchrome-plainbackground.jpg?v=1650507365",
       "link": "https://jaipur.watch/products/bw02",
-      "description": "Baagh Collection | Made from 1947 British India One Rupee Coin (Tiger) | Miyota 8215 Automatic | 43mm 316L SS | Sapphire crystal (front & back) with AR coating | 22mm genuine leather strap | 5 ATM | 42hr power reserve",
+      "description": "Baagh Collection | Certified British India One Rupee Coin (1947) dial with gold walking tiger, bilingual Latin/Devanagari legend | Japanese Miyota 8215 Automatic, 42hr power reserve | 43mm OD 316L stainless steel | Sapphire crystal front & back with AR coating | 22mm genuine leather strap | 5 ATM | Preorder - up to 75 days to process | Roman numerals",
       "series": "BAAGH",
       "addedAt": "2026-09-20",
       "movement": "Automatic",
-      "watchType": [],
+      "watchType": [
+        "Dress",
+        "Heritage"
+      ],
       "dialSize": 43.0,
       "limited": false,
       "microbrand": true,
-      "upcoming": false
+      "upcoming": true
     },
     {
       "id": "jaipur-devanagari-baagh-steel-bw03",
       "name": "JAIPUR WATCH CO. DEVANAGARI BAAGH STEEL",
       "brand": "JAIPUR WATCH CO.",
       "price": 60000,
-      "image": "https://jaipur.watch/cdn/shop/products/cromesilver-Tiger1947-plainbackground_1_1b1dd37c-8a39-41ad-b765-1db99497f959.jpg?v=1650505800",
+      "image": "https://jaipur.watch/cdn/shop/files/1_3a2e6688-6154-4337-ba4d-739ff1d86daa.jpg?v=1773671818",
       "link": "https://jaipur.watch/products/bw03",
-      "description": "Baagh Collection | Made from 1947 British India One Rupee Coin (Tiger) | Miyota 8215 Automatic | 43mm 316L SS | Sapphire crystal (front & back) with AR coating | 22mm genuine leather strap | 5 ATM | 42hr power reserve | Devanagari numerals",
+      "description": "Baagh Collection | Certified British India One Rupee Coin (1947) dial with gold walking tiger, bilingual Latin/Devanagari legend | Japanese Miyota 8215 Automatic, 42hr power reserve | 43mm OD 316L stainless steel | Sapphire crystal front & back with AR coating | 22mm genuine leather strap | 5 ATM | Preorder - up to 75 days to process | Devanagari numerals | Also listed at /products/devanagari-baagh-steel-bw17",
       "series": "BAAGH",
       "addedAt": "2026-09-20",
       "movement": "Automatic",
-      "watchType": [],
+      "watchType": [
+        "Dress",
+        "Heritage"
+      ],
       "dialSize": 43.0,
       "limited": false,
       "microbrand": true,
-      "upcoming": false
+      "upcoming": true
     },
     {
       "id": "sylvi-certified-imperfect-vanguard-black",
@@ -4472,5 +4478,5 @@
       "addedAt": "2026-11-27"
     }
   ],
-  "lastUpdated": "2026-11-27T13:00:00.000Z"
+  "lastUpdated": "2026-11-27T14:00:00.000Z"
 }
