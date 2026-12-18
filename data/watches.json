@@ -4476,7 +4476,47 @@
       "upcoming": false,
       "limited": false,
       "addedAt": "2026-11-27"
+    },
+    {
+      "id": "jaipur-devanagari-baagh-iii-steel-bw14",
+      "name": "JAIPUR WATCH CO. DEVANAGARI BAAGH III STEEL",
+      "brand": "JAIPUR WATCH CO.",
+      "price": 60000,
+      "image": "https://jaipur.watch/cdn/shop/files/11_33dddb31-734c-4cfc-a277-20ab824f5003.png?v=1789363900",
+      "link": "https://jaipur.watch/products/devnagari-baagh-bw14",
+      "description": "Baagh III Collection | Certified British India Half Rupee Coin (1946-1947) dial with gold walking tiger and Devanagari legend | Japanese Miyota 8215 Automatic | 43mm 316L grade stainless steel case, 14mm thick | Sapphire crystal with internal AR coating | Exhibition case back | 22mm leather strap with butterfly clasp | 5 ATM | Baagh III is offered in five variants - golden and silver cases with Roman, Devanagari or Arabic numerals. Preorder - up to 75 days to process",
+      "series": "BAAGH",
+      "movement": "Automatic",
+      "dialSize": 43,
+      "watchType": [
+        "Dress",
+        "Heritage"
+      ],
+      "microbrand": true,
+      "upcoming": true,
+      "limited": false,
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "jaipur-devanagari-baagh-gold-plated-bw16",
+      "name": "JAIPUR WATCH CO. DEVANAGARI BAAGH GOLD PLATED",
+      "brand": "JAIPUR WATCH CO.",
+      "price": 60000,
+      "image": "https://jaipur.watch/cdn/shop/files/2_1d016cc0-e7f1-4b61-ba6b-f9392daa4535.jpg?v=1773671839",
+      "link": "https://jaipur.watch/products/devanagari-baagh-steel-bw16",
+      "description": "Baagh Collection - Gold Plated case | Certified British India One Rupee Coin (1947) dial with silver walking tiger and Devanagari numerals | Japanese Miyota 8215 Automatic, 42hr power reserve | 43mm OD 316L stainless steel, gold plated | Sapphire crystal front & back with AR coating, see-through back | 22mm genuine leather strap | 5 ATM | Preorder - up to 75 days to process",
+      "series": "BAAGH",
+      "movement": "Automatic",
+      "dialSize": 43,
+      "watchType": [
+        "Dress",
+        "Heritage"
+      ],
+      "microbrand": true,
+      "upcoming": true,
+      "limited": false,
+      "addedAt": "2026-11-27"
     }
   ],
-  "lastUpdated": "2026-11-27T14:00:00.000Z"
+  "lastUpdated": "2026-11-27T14:30:00.000Z"
 }
