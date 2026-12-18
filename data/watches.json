@@ -4516,7 +4516,27 @@
       "upcoming": true,
       "limited": false,
       "addedAt": "2026-11-27"
+    },
+    {
+      "id": "jaipur-eternal-green-opal-wristwear",
+      "name": "JAIPUR WATCH CO. THE ETERNAL GREEN OPAL WRISTWEAR",
+      "brand": "JAIPUR WATCH CO.",
+      "price": 60000,
+      "image": "https://jaipur.watch/cdn/shop/files/35_c14354d1-194d-4353-b99b-6b638c08ba12.png?v=1789205348",
+      "link": "https://jaipur.watch/products/the-eternal-opal-wristwear",
+      "description": "The Eternal Green Opal Wristwear - One Pice Heritage Watch. Green opal and aventurine dial set around a genuine Indian One Pice coin (1953) bearing the iconic galloping horse - the first coin minted in independent India. Silver-tone 316L grade stainless steel case, 42mm and 14mm thick, sapphire crystal, Japanese TMI NH35A automatic movement, 20mm green leather strap. Handcrafted in Jaipur.",
+      "series": "ETERNAL",
+      "movement": "Automatic",
+      "dialSize": 42,
+      "watchType": [
+        "Dress",
+        "Heritage"
+      ],
+      "microbrand": true,
+      "upcoming": false,
+      "limited": false,
+      "addedAt": "2026-12-18"
     }
   ],
-  "lastUpdated": "2026-11-27T14:30:00.000Z"
+  "lastUpdated": "2026-12-18T14:00:00.000Z"
 }
